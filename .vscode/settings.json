@@ -1,0 +1,14 @@
+{
+  "c-cpp-compile-run.save-before-compile": true,
+  "c-cpp-compile-run.output-location": "${workspaceFolder}/output",
+  "c-cpp-compile-run.c-compiler": "/usr/bin/clang",
+  "c-cpp-compile-run.cpp-compiler": "/usr/bin/clang++",
+  "c-cpp-compile-run.c-flags": "-std=c11 -Wall -Wextra -g -O0",
+  "c-cpp-compile-run.cpp-flags": "-std=c++17 -Wall -Wextra -g -O0",
+  "c-cpp-compile-run.c-linker-flags": "",
+  "c-cpp-compile-run.cpp-linker-flags": "",
+  "c-cpp-compile-run.run-in-external-terminal": false,
+  "c-cpp-compile-run.should-show-notifications": true,
+  "c-cpp-compile-run.debugger-mimode": "lldb",
+  "c-cpp-compile-run.debugger-path": "/usr/bin/lldb"
+}
